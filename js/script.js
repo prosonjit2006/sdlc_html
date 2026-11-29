@@ -57,16 +57,16 @@ function validateEmail() {
 
     // if (mailFlag == true) {
     //     if(window.location.pathname.includes("index.html")) {
-    //         window.open("./")
+    //         window.open("../")
     //     }
     //     if (window.location.pathname.includes("about.html")) {
-    //         window.open("./aboutSuccess.html?page=about", "_blank");
+    //         window.open("../aboutSuccess.html?page=about", "_blank");
     //     }
     //     else if (window.location.pathname.includes("services.html")) {
-    //         window.open("./serviceSuccess.html?page=services", "_blank");
+    //         window.open("../serviceSuccess.html?page=services", "_blank");
     //     }
     //     else if(window.location.pathname.includes("blog.html")) {
-    //         window.open("./blogSuccess.html?page=blog", "_blank");
+    //         window.open("../blogSuccess.html?page=blog", "_blank");
     //     }
     // }
 // });
